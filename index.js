@@ -28,7 +28,7 @@ app.post('/', async (req, res) => {
     return res.status(400).send("Bad Request: 'prompt' is required.");
   }
 
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-preview:generateContent?key=${geminiApiKey}`;
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${geminiApiKey}`;
 
   try {
     const geminiResponse = await axios.post(url, {
